@@ -1,0 +1,33 @@
+{
+    "patient_id": "brats19_tmc_21360_1",
+    "target_class": 3,
+    "target_name": "Enhancing Tumour",
+    "target_layer": "model.1.submodule.1.submodule.1.submodule.conv.unit0.conv",
+    "heatmap_shape": [
+        64,
+        64,
+        64
+    ],
+    "threshold_analysis": {
+        "top_20_percent": {
+            "precision": 0.05031566499455448,
+            "tumour_coverage": 0.9999999999962093
+        },
+        "top_10_percent": {
+            "precision": 0.10062941064272339,
+            "tumour_coverage": 0.9999999999962093
+        },
+        "top_5_percent": {
+            "precision": 0.19034177601450233,
+            "tumour_coverage": 0.9457922668652549
+        },
+        "top_3_percent": {
+            "precision": 0.2340750158929001,
+            "tumour_coverage": 0.6978771796789315
+        },
+        "top_1_percent": {
+            "precision": 0.18840579710073072,
+            "tumour_coverage": 0.18726307808875187
+        }
+    }
+}

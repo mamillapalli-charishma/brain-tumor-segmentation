@@ -1,0 +1,24 @@
+{
+    "project": "Robust and Explainable Brain Tumor Segmentation Using Uncertainty-Aware Deep Learning",
+    "dataset": "BraTS 2019",
+    "architecture": "3D U-Net",
+    "input_modalities": [
+        "FLAIR",
+        "T1",
+        "T1ce",
+        "T2"
+    ],
+    "input_shape": [
+        4,
+        64,
+        64,
+        64
+    ],
+    "output_classes": 4,
+    "training_patients": 12,
+    "validation_patients": 3,
+    "testing_patients": 3,
+    "epochs": 3,
+    "device": "cpu",
+    "best_validation_loss": 2.264552036921183
+}

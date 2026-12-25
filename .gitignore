@@ -1,0 +1,47 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Datasets and cached MRI volumes
+dataset/
+*.nii
+*.nii.gz
+*.npy
+*.npz
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# MongoDB and secrets
+.env
+.env.*
+!.env.example
+secrets/
+mongodb_data/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated outputs
+app/outputs/
+
+# Local agent instructions and patient split metadata
+.agents/
+patient_splits.json

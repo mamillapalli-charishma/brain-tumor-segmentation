@@ -1,0 +1,52 @@
+{
+    "project_title": "Robust and Explainable Brain Tumor Segmentation Using Uncertainty-Aware Deep Learning",
+    "dataset": "BraTS 2019",
+    "model": "Brain-mask-constrained 3D U-Net",
+    "input_shape": [
+        4,
+        64,
+        64,
+        64
+    ],
+    "test_patients": [
+        "brats19_tmc_21360_1",
+        "brats19_2013_24_1",
+        "brats19_tcia06_372_1"
+    ],
+    "test_mean_dice": 0.2136,
+    "class_dice": {
+        "class_1": 0.0304,
+        "class_2": 0.5343,
+        "class_3": 0.0762
+    },
+    "uncertainty": {
+        "method": "Monte Carlo Dropout",
+        "samples": 20,
+        "tumour_predictive_entropy": 0.9403192,
+        "tumour_mutual_information": 0.111743875
+    },
+    "explainability": {
+        "method": "Grad-CAM",
+        "target_class": 3,
+        "heatmap_shape": [
+            64,
+            64,
+            64
+        ]
+    },
+    "robustness": {
+        "gaussian_noise_mean_dice": [
+            0.2136,
+            0.2127,
+            0.2127,
+            0.2136
+        ],
+        "intensity_scaling_mean_dice": [
+            0.2124,
+            0.2135,
+            0.2136,
+            0.2132,
+            0.2127
+        ]
+    }
+}

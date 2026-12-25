@@ -1,0 +1,9 @@
+﻿--extra-index-url https://download.pytorch.org/whl/cpu
+monai==1.4.0
+nibabel==5.3.2
+numpy==1.26.4
+plotly==7.3.0
+pymongo==4.20.3
+scipy==1.13.1
+streamlit==1.69.0
+torch==2.5.1+cpu

@@ -1,0 +1,7 @@
+{
+    "Model": "Brain-Mask-Constrained 3D U-Net",
+    "Class 1 Dice": 0.0299,
+    "Class 2 Dice": 0.6113,
+    "Class 3 Dice": 0.0919,
+    "Mean Foreground Dice": 0.2444
+}

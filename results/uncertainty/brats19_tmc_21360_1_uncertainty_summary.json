@@ -1,0 +1,8 @@
+{
+    "patient_id": "brats19_tmc_21360_1",
+    "mc_samples": 20,
+    "tumour_predictive_entropy": 0.9403191804885864,
+    "background_predictive_entropy": 0.042982544749975204,
+    "tumour_mutual_information": 0.11174387484788895,
+    "background_mutual_information": 0.007776840589940548
+}
